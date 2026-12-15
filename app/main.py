@@ -21,7 +21,7 @@ def home():
 
 @app.get("/health")
 def health():
-    return {"status": "broken"}
+    return {"status": "healthy"}
 
 
 @app.post("/notes", status_code=201)
